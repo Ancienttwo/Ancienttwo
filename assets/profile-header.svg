@@ -1,0 +1,72 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ancienttwo — Reliable Agent Systems</title>
+  <desc id="desc">A dark, amber-accented header for Ancienttwo's GitHub profile.</desc>
+  <defs>
+    <linearGradient id="surface" x1="54" y1="24" x2="1226" y2="296" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101827"/>
+      <stop offset="0.54" stop-color="#090E17"/>
+      <stop offset="1" stop-color="#070A10"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1048 72) rotate(131.768) scale(337.35 383.039)">
+      <stop stop-color="#F6C453" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F6C453" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x1="85" y1="80" x2="1125" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD77A"/>
+      <stop offset="0.52" stop-color="#F4A53A"/>
+      <stop offset="1" stop-color="#E86B35"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#9BA8BC" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="frame">
+      <rect x="16" y="16" width="1248" height="288" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="320" rx="32" fill="#05080D"/>
+  <rect x="8" y="8" width="1264" height="304" rx="28" stroke="#283449" stroke-opacity="0.58"/>
+  <g clip-path="url(#frame)">
+    <rect x="16" y="16" width="1248" height="288" rx="28" fill="url(#surface)"/>
+    <rect x="16" y="16" width="1248" height="288" fill="url(#grid)"/>
+    <rect x="16" y="16" width="1248" height="288" fill="url(#amberGlow)"/>
+
+    <circle cx="1182" cy="157" r="122" stroke="#F5B54B" stroke-opacity="0.08" stroke-width="34"/>
+    <circle cx="1182" cy="157" r="75" stroke="#F5B54B" stroke-opacity="0.12"/>
+    <path d="M1040 68H1090L1118 96H1246" stroke="#F4A53A" stroke-opacity="0.35"/>
+    <path d="M1018 246H1080L1111 215H1246" stroke="#E86B35" stroke-opacity="0.3"/>
+    <circle cx="1039" cy="68" r="3" fill="#FFD77A"/>
+    <circle cx="1019" cy="246" r="3" fill="#F08B3E"/>
+
+    <g opacity="0.95" transform="translate(78 0)">
+      <rect x="1078" y="66" width="26" height="26" rx="4" fill="#FFD77A"/>
+      <rect x="1108" y="66" width="26" height="26" rx="4" fill="#F5B54B"/>
+      <rect x="1138" y="96" width="26" height="26" rx="4" fill="#F4A53A"/>
+      <rect x="1108" y="126" width="26" height="26" rx="4" fill="#E98A39"/>
+      <rect x="1078" y="156" width="26" height="26" rx="4" fill="#E86B35"/>
+      <rect x="1078" y="186" width="26" height="26" rx="4" fill="#F4A53A"/>
+      <rect x="1108" y="216" width="56" height="26" rx="4" fill="#FFD77A"/>
+    </g>
+
+    <rect x="76" y="60" width="246" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.055"/>
+    <rect x="76.5" y="60.5" width="245" height="27" rx="13.5" stroke="#FFD77A" stroke-opacity="0.22"/>
+    <circle cx="94" cy="74" r="4" fill="#F6C453"/>
+    <text x="108" y="78" fill="#C7D0DE" font-family="'SFMono-Regular', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.1">INDEPENDENT BUILDER</text>
+
+    <text x="74" y="178" fill="#F7F3E9" font-family="'SF Pro Display', 'Avenir Next', sans-serif" font-size="72" font-weight="750" letter-spacing="8">ANCIENTTWO</text>
+    <rect x="76" y="198" width="64" height="4" rx="2" fill="url(#signal)"/>
+    <text x="154" y="208" fill="#AEB9C9" font-family="'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="500" letter-spacing="1.45">RELIABLE AGENT SYSTEMS FOR REAL SOFTWARE WORK</text>
+
+    <g opacity="0.88">
+      <text x="76" y="260" fill="#F1B654" font-family="'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="650" letter-spacing="1.5">AGENTS</text>
+      <text x="153" y="260" fill="#526176" font-family="'SFMono-Regular', Menlo, monospace" font-size="12">/</text>
+      <text x="172" y="260" fill="#F1B654" font-family="'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="650" letter-spacing="1.5">WORKFLOWS</text>
+      <text x="274" y="260" fill="#526176" font-family="'SFMono-Regular', Menlo, monospace" font-size="12">/</text>
+      <text x="293" y="260" fill="#F1B654" font-family="'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="650" letter-spacing="1.5">ARCHITECTURE</text>
+    </g>
+  </g>
+  <rect x="16.5" y="16.5" width="1247" height="287" rx="27.5" stroke="#FFFFFF" stroke-opacity="0.075"/>
+</svg>
